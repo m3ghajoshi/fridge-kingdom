@@ -119,3 +119,5 @@
 2026-12-01 afternoon run: skipped. Metricool still shows Eps 21–24 as ERROR ("You have reached your Metricool account limit"); Eps 21–24 not on YouTube. Ep 25 not made or scheduled. Resume once the limit is fixed and Eps 21–24 are live.
 
 2026-12-02 morning run: skipped. Metricool still shows Eps 21–24 as ERROR ("You have reached your Metricool account limit"); Eps 21–24 not on YouTube. Ep 25 not made or scheduled. Resume once the limit is fixed and Eps 21–24 are live.
+
+2026-12-02 afternoon run: skipped. Metricool still shows Eps 21–24 as ERROR ("You have reached your Metricool account limit"); Eps 21–24 not on YouTube. Ep 25 not made or scheduled. Resume once the limit is fixed and Eps 21–24 are live.
