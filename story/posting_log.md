@@ -43,6 +43,7 @@
 | 22 | 2026-11-12 | 14:00 | Thu | (posted late via YouTube Studio: Metricool limit) |
 | 23 | 2026-11-12 | 17:00 | Thu | (FAILED: Metricool account limit; not on YouTube) |
 | 24 | 2026-11-13 | 10:00 | Fri | (FAILED: Metricool account limit; not on YouTube) |
+| 23 | 2026-12-06 | 17:00 | Sun | (republish of the failed 11-12 post) |
 
 2026-11-13 afternoon run: skipped. Eps 21–24 all hit Metricool "You have reached your Metricool account limit"; Eps 23 and 24 are still unpublished, so Ep 25 was not made or scheduled (it would fail too and air out of story order). Resume once the limit is fixed and Eps 23–24 are live.
 
@@ -135,3 +136,10 @@
 2026-12-05 afternoon run: skipped. Metricool still shows Eps 21–24 as ERROR ("You have reached your Metricool account limit"); Eps 23–24 not on YouTube. Ep 25 not made or scheduled. Resume once the limit is fixed and Eps 23–24 are live.
 
 2026-12-06 morning run: skipped. Metricool still shows Eps 21–24 as ERROR ("You have reached your Metricool account limit"); Eps 21–24 not on YouTube. Ep 25 not made or scheduled. Resume once the limit is fixed and Eps 21–24 are live.
+
+2026-12-06 afternoon run: posting resumed. Ep 23 re-rendered from its existing code and scheduled for 17:00 (post uuid -5903401020096165738). Not yet confirmed as published at the time of writing.
+
+**How the Metricool limit works (read before skipping a run):** Metricool's help page says the Free plan publishes up to 20 posts per calendar month and the count resets on the 1st (https://help.metricool.com/main-differences-between-free-and-paid-plans-bl0v9). 20 posts went out 11-01 to 11-11, then Eps 21-24 failed, which fits that cap (the account's plan itself was not checked). The November posts keep their ERROR status permanently, so they say nothing about whether the limit applies now. The December skips above relied on those old errors.
+
+- Next run: check the NEW Ep 23 post (2026-12-06 17:00). If PUBLISHED, post Ep 24 (already animated), then Ep 25 onward. If it is ERROR, report the exact error to Megha and don't post out of order.
+- At two posts a day, 20 posts run out after about 10 days. Once 20 posts have PUBLISHED in a calendar month, hold until the 1st unless Megha has upgraded.
