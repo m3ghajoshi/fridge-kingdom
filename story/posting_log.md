@@ -45,6 +45,7 @@
 | 24 | 2026-11-13 | 10:00 | Fri | (FAILED: Metricool account limit; not on YouTube) |
 | 23 | 2026-12-06 | 17:00 | Sun | (republish of the failed 11-12 post) |
 | 24 | 2026-12-07 | 10:00 | Mon | (republish of the failed 11-13 post) |
+| 25 | 2026-12-07 | 17:00 | Mon | |
 
 2026-11-13 afternoon run: skipped. Eps 21–24 all hit Metricool "You have reached your Metricool account limit"; Eps 23 and 24 are still unpublished, so Ep 25 was not made or scheduled (it would fail too and air out of story order). Resume once the limit is fixed and Eps 23–24 are live.
 
@@ -146,3 +147,5 @@
 - At two posts a day, 20 posts run out after about 10 days. Once 20 posts have PUBLISHED in a calendar month, hold until the 1st unless Megha has upgraded.
 
 2026-12-07 morning run: Ep 23 confirmed PUBLISHED (tvj42qohEL0). Ep 24 re-rendered and scheduled for 10:00 (post uuid 1280234024166966960); not yet confirmed as published at the time of writing. It is the 2nd post of December. Next run: check it, then animate and post Ep 25 (The Duck in the Dark).
+
+2026-12-07 afternoon run: Ep 24 confirmed PUBLISHED (bKBBnHtDY3A). Ep 25 animated and scheduled for 17:00 (post uuid 6962986998110372943); not yet confirmed as published at the time of writing. It is the 3rd post of December (see the monthly-limit note above). Next run: check it, then make Ep 26 (Copycats).
