@@ -47,6 +47,7 @@
 | 24 | 2026-12-07 | 10:00 | Mon | (republish of the failed 11-13 post) |
 | 25 | 2026-12-07 | 17:00 | Mon | |
 | 26 | 2026-12-08 | 10:00 | Tue | |
+| 27 | 2026-12-08 | 17:00 | Tue | |
 
 2026-11-13 afternoon run: skipped. Eps 21–24 all hit Metricool "You have reached your Metricool account limit"; Eps 23 and 24 are still unpublished, so Ep 25 was not made or scheduled (it would fail too and air out of story order). Resume once the limit is fixed and Eps 23–24 are live.
 
@@ -152,3 +153,5 @@
 2026-12-07 afternoon run: Ep 24 confirmed PUBLISHED (bKBBnHtDY3A). Ep 25 animated and scheduled for 17:00 (post uuid 6962986998110372943); not yet confirmed as published at the time of writing. It is the 3rd post of December (see the monthly-limit note above). Next run: check it, then make Ep 26 (Copycats).
 
 2026-12-08 morning run: Ep 25 confirmed PUBLISHED (faSWpOLGqrk). Ep 26 animated and scheduled for 10:00 (post uuid -8520909627998322517); not yet confirmed as published at the time of writing. It is the 4th post of December (see the monthly-limit note above). Next run: check it, then make Ep 27 (The Big Chill).
+
+2026-12-08 afternoon run: Ep 26 confirmed PUBLISHED (oP49ATxlOrc). Ep 27 animated and scheduled for 17:00 (post uuid -8501526351214394961); not yet confirmed as published at the time of writing. It is the 5th post of December (see the monthly-limit note above). Next run: check it, then make Ep 28 (The Claw in the Vent).
