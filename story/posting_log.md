@@ -49,6 +49,7 @@
 | 26 | 2026-12-08 | 10:00 | Tue | |
 | 27 | 2026-12-08 | 17:00 | Tue | |
 | 28 | 2026-12-09 | 10:00 | Wed | |
+| 29 | 2026-12-09 | 17:00 | Wed | |
 
 2026-11-13 afternoon run: skipped. Eps 21–24 all hit Metricool "You have reached your Metricool account limit"; Eps 23 and 24 are still unpublished, so Ep 25 was not made or scheduled (it would fail too and air out of story order). Resume once the limit is fixed and Eps 23–24 are live.
 
@@ -158,3 +159,5 @@
 2026-12-08 afternoon run: Ep 26 confirmed PUBLISHED (oP49ATxlOrc). Ep 27 animated and scheduled for 17:00 (post uuid -8501526351214394961); not yet confirmed as published at the time of writing. It is the 5th post of December (see the monthly-limit note above). Next run: check it, then make Ep 28 (The Claw in the Vent).
 
 2026-12-09 morning run: Ep 27 confirmed PUBLISHED (NCkwO-iz5Z8). Ep 28 animated and scheduled for 10:00 (post uuid -3385889947318009126); not yet confirmed as published at the time of writing. It is the 6th post of December (see the monthly-limit note above). Next run: check it, then make Ep 29 (The Visitor).
+
+2026-12-09 afternoon run: Ep 28 confirmed PUBLISHED (c6Svak0bzq0). Ep 29 animated and scheduled for 17:00 (post uuid 3425192891081572416); not yet confirmed as published at the time of writing. It is the 7th post of December (see the monthly-limit note above). Next run: check it, then make Ep 30 (Grandma's Letters).
