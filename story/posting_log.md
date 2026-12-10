@@ -50,6 +50,7 @@
 | 27 | 2026-12-08 | 17:00 | Tue | |
 | 28 | 2026-12-09 | 10:00 | Wed | |
 | 29 | 2026-12-09 | 17:00 | Wed | |
+| 30 | 2026-12-10 | 10:00 | Thu | |
 
 2026-11-13 afternoon run: skipped. Eps 21–24 all hit Metricool "You have reached your Metricool account limit"; Eps 23 and 24 are still unpublished, so Ep 25 was not made or scheduled (it would fail too and air out of story order). Resume once the limit is fixed and Eps 23–24 are live.
 
