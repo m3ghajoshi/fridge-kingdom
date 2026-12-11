@@ -53,6 +53,7 @@
 | 30 | 2026-12-10 | 10:00 | Thu | |
 | 31 | 2026-12-10 | 17:00 | Thu | |
 | 32 | 2026-12-11 | 10:00 | Fri | |
+| 33 | 2026-12-11 | 17:00 | Fri | |
 
 2026-11-13 afternoon run: skipped. Eps 21–24 all hit Metricool "You have reached your Metricool account limit"; Eps 23 and 24 are still unpublished, so Ep 25 was not made or scheduled (it would fail too and air out of story order). Resume once the limit is fixed and Eps 23–24 are live.
 
@@ -166,3 +167,5 @@
 2026-12-09 afternoon run: Ep 28 confirmed PUBLISHED (c6Svak0bzq0). Ep 29 animated and scheduled for 17:00 (post uuid 3425192891081572416); not yet confirmed as published at the time of writing. It is the 7th post of December (see the monthly-limit note above). Next run: check it, then make Ep 30 (Grandma's Letters).
 
 2026-12-11 morning run: Eps 30 and 31 confirmed PUBLISHED by the 12-10 nightly run. Ep 32 (Melting Majesty) animated and scheduled for 10:00 (post uuid 2803122055511885791); not yet confirmed as published at the time of writing. It is the 10th post of December (see the monthly-limit note above). Next run: check it, then make Ep 33 (The Hand Meets the King).
+
+2026-12-11 afternoon run: Ep 32 confirmed PUBLISHED (-UvIT-X0bRc). Ep 33 (The Hand Meets the King) animated and scheduled for 17:00 (post uuid 6095923338376921707); not yet confirmed as published at the time of writing. It is the 11th post of December (see the monthly-limit note above). Next run: check it, then make Ep 34 (Two Kingdoms).
