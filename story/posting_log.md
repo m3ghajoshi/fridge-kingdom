@@ -55,6 +55,7 @@
 | 32 | 2026-12-11 | 10:00 | Fri | |
 | 33 | 2026-12-11 | 17:00 | Fri | |
 | 34 | 2026-12-12 | 10:00 | Sat | |
+| 35 | 2026-12-12 | 17:00 | Sat | |
 
 2026-11-13 afternoon run: skipped. Eps 21–24 all hit Metricool "You have reached your Metricool account limit"; Eps 23 and 24 are still unpublished, so Ep 25 was not made or scheduled (it would fail too and air out of story order). Resume once the limit is fixed and Eps 23–24 are live.
 
@@ -172,3 +173,5 @@
 2026-12-11 afternoon run: Ep 32 confirmed PUBLISHED (-UvIT-X0bRc). Ep 33 (The Hand Meets the King) animated and scheduled for 17:00 (post uuid 6095923338376921707); not yet confirmed as published at the time of writing. It is the 11th post of December (see the monthly-limit note above). Next run: check it, then make Ep 34 (Two Kingdoms).
 
 2026-12-12 morning run: Ep 33 confirmed PUBLISHED (wtLJebvV4vg). Ep 34 (Two Kingdoms) animated and scheduled for 10:00 (post uuid 241692326277367068); not yet confirmed as published at the time of writing. It is the 12th post of December (see the monthly-limit note above). Next run: check it, then make Ep 35 (The Treaty), the last episode of Week 3.
+
+2026-12-12 afternoon run: Ep 34 confirmed PUBLISHED (zN27k1oOKi4). Ep 35 (The Treaty, the last episode of Week 3) animated and scheduled for 17:00 (post uuid 2333656359339970095); not yet confirmed as published at the time of writing. It is the 13th post of December (see the monthly-limit note above). Next run: check it, then write Week 4 (Eps 36-49: no week covers Ep 36 yet), do the weekly posting-time review, and make Ep 36.
