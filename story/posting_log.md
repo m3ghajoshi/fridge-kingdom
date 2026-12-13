@@ -14,6 +14,7 @@
 | 1 | Start with 10:00 and 17:00 | Owner's chosen starting times | Pending data |
 | 2 | No change: keep 10:00 (test) and 17:00 (control) | Review on 2026-11-05: Metricool still returns no per-video YouTube views for any episode (rows empty, analytics lag), so there's no own data to compare slots. Metricool's best-time-to-post for YouTube (Pacific) peaks at 16:00 on weekdays (≈10.4k–12.0k Tue–Fri), with a secondary morning peak at exactly 10:00 (≈8.6k–10.7k, higher than 9:00 or 11:00); weekends are about half as strong and also peak at 16:00–17:00 and 10:00. Both current slots sit on peaks, so moving the test slot without any baseline would be a blind change. Next review (Week 3): if 10:00 episodes trail 17:00 episodes at 72h across several episodes, test 15:00 or 16:00 as the morning-run slot | Pending data |
 | 3 | No change: keep 10:00 (test) and 17:00 (control) | Review on 2026-11-12: Metricool still returns zero per-video YouTube rows (YTVV empty for 11-01→11-12), so there is still no own data to compare the two slots at 72h. Best-time-to-post for YouTube (Pacific, week of 11-12) is unchanged in shape: weekday peak at 16:00 (≈9.4k–12.0k), secondary peak at exactly 10:00 (≈7.8k–10.7k, higher than 9:00 and 11:00); weekends roughly half, peaking 16:00 and 10:00. Both slots still sit on peaks. Also, Ep 21 failed to publish (Metricool account limit), so posting is blocked regardless of slot. Next review (Week 4): if per-video data exists and 10:00 trails 17:00 at 72h across several episodes, test 15:00 or 16:00 for the morning run | Pending data |
+| 4 | No change: keep 10:00 (test) and 17:00 (control) | Review on 2026-12-13: Metricool still returns zero per-video YouTube rows (YTVV17/02/04/06/08 for 11-01→12-13 empty; 40th day), so there is still no own data to compare the slots at 72h. Best-time-to-post for YouTube (Pacific, week of 12-13) has the same shape as before: weekday peak at 16:00 (≈9.4k–12.0k Mon–Fri), a secondary peak at exactly 10:00 (≈7.8k–10.7k, above 9:00 and 11:00), 17:00 is the second-best afternoon hour; weekends roughly half, also peaking 16:00 and 10:00. Both slots still sit on peaks, and moving the test slot blind would teach nothing. Next review (Week 5): if per-video data exists and 10:00 trails 17:00 at 72h across several episodes, test 15:00 or 16:00 for the morning run | Pending data |
 
 ## Posts
 
@@ -56,6 +57,7 @@
 | 33 | 2026-12-11 | 17:00 | Fri | |
 | 34 | 2026-12-12 | 10:00 | Sat | |
 | 35 | 2026-12-12 | 17:00 | Sat | |
+| 36 | 2026-12-13 | 10:00 | Sun | |
 
 2026-11-13 afternoon run: skipped. Eps 21–24 all hit Metricool "You have reached your Metricool account limit"; Eps 23 and 24 are still unpublished, so Ep 25 was not made or scheduled (it would fail too and air out of story order). Resume once the limit is fixed and Eps 23–24 are live.
 
@@ -175,3 +177,5 @@
 2026-12-12 morning run: Ep 33 confirmed PUBLISHED (wtLJebvV4vg). Ep 34 (Two Kingdoms) animated and scheduled for 10:00 (post uuid 241692326277367068); not yet confirmed as published at the time of writing. It is the 12th post of December (see the monthly-limit note above). Next run: check it, then make Ep 35 (The Treaty), the last episode of Week 3.
 
 2026-12-12 afternoon run: Ep 34 confirmed PUBLISHED (zN27k1oOKi4). Ep 35 (The Treaty, the last episode of Week 3) animated and scheduled for 17:00 (post uuid 2333656359339970095); not yet confirmed as published at the time of writing. It is the 13th post of December (see the monthly-limit note above). Next run: check it, then write Week 4 (Eps 36-49: no week covers Ep 36 yet), do the weekly posting-time review, and make Ep 36.
+
+2026-12-13 morning run: Ep 35 confirmed PUBLISHED (cusrMhUTtg8). No week covered Ep 36, so Week 4 was written (`story/week4.md`, Eps 36–49: The Big Clean-Out + Escape from the Bin) and the weekly posting-time review done (no change, see Experiments). Ep 36 (Wilt's Warning) animated and scheduled for 10:00 (post uuid 4036838144110118639); not yet confirmed as published at the time of writing. It is the 14th post of December (see the monthly-limit note above): if the 20-post cap applies, 6 remain, so Ep 42 (end of Arc A) would be the last in December. Next run: check it, then make Ep 37 (Sudsy).

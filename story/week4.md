@@ -1,6 +1,6 @@
 # Week 4: "The Big Clean-Out" + "Escape from the Bin" (Episodes 36–49)
 
-Two linked 7-episode arcs. Arc A (Eps 36–42) continues straight from Ep 35's cliffhanger: Wilt's countdown has ended, and the Hand arrives for cleaning day in a big yellow rubber glove, with a living sponge. Things start going into the trash bag, and in the end so does Wilt. Arc B (Eps 43–49) is the rescue: the team escapes the fridge into the huge kitchen, finds the bin, meets the bin's slippery mayor, and has to get everyone home.
+Two linked 7-episode arcs. Arc A (Eps 36–42) continues straight from Ep 35's cliffhanger: Wilt's countdown has ended, and the Hand arrives for cleaning day in a big pink rubber glove, with a living sponge. Things start going into the trash bag, and in the end so does Wilt. Arc B (Eps 43–49) is the rescue: the team escapes the fridge into the huge kitchen, finds the bin, meets the bin's slippery mayor, and has to get everyone home.
 
 **New characters this week**
 
@@ -28,7 +28,7 @@ The treaty party is in full swing. Wilt crashes it with terrible news, and nobod
 | 17–21s | Dill laughs it off and shows off his icicle crown; Grandma BONKs him. | HA HA; BONK |
 | 21–25s | The Duck's one motion: on the ice slide, it slowly turns its head toward the door. Everyone follows its gaze. | Silence; creak |
 | 25–29s | THMP. THMP. THMP. Everyone grabs each other. The door opens: blinding light. | Footsteps; choir |
-| 29–38.5s | The Hand comes in wearing a huge yellow rubber glove, holding a dripping sponge. The sponge opens two big eyes and grins. | Squeak of rubber; DUN DUN |
+| 29–38.5s | The Hand comes in wearing a huge pink rubber glove, holding a dripping sponge. The sponge opens two big eyes and grins. | Squeak of rubber; DUN DUN |
 | 38.5–40s | TO BE CONTINUED... | Duck squeak |
 
 Duck: perched halfway down the ice slide in its party hat. New assets: the rubber glove, Sudsy.
@@ -62,7 +62,7 @@ Wilt defends years of drawings. Sudsy has never seen art before.
 | 16–22s | Sudsy raises its scrubby side to the mural... and stops. Its eyes go wide at the drawings. | Music box |
 | 22–28s | Wilt scratches a quick portrait of Sudsy. Sudsy blushes so hard it blows a giant bubble. Friends. | Scratch; pop; awww |
 | 28–33s | The Duck's one motion: in a corner of the drawer, it blinks at the new drawing. | Squeak |
-| 33–38.5s | The yellow glove reaches into the drawer, pinches Wilt by its brown edge, and lifts it away. | Rubber squeak; DUN DUN |
+| 33–38.5s | The pink glove reaches into the drawer, pinches Wilt by its brown edge, and lifts it away. | Rubber squeak; DUN DUN |
 | 38.5–40s | TO BE CONTINUED... | Duck squeak |
 
 Duck: in the crisper drawer, under the two-Ducks drawing. Wilt's bigger moment.
