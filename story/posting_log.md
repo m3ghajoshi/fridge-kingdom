@@ -61,6 +61,7 @@
 | 37 | 2026-12-13 | 17:00 | Sun | |
 | 38 | 2026-12-14 | 10:00 | Mon | |
 | 39 | 2026-12-14 | 17:00 | Mon | |
+| 40 | 2026-12-15 | 10:00 | Tue | |
 
 2026-11-13 afternoon run: skipped. Eps 21–24 all hit Metricool "You have reached your Metricool account limit"; Eps 23 and 24 are still unpublished, so Ep 25 was not made or scheduled (it would fail too and air out of story order). Resume once the limit is fixed and Eps 23–24 are live.
 
@@ -186,3 +187,5 @@
 2026-12-14 morning run: Eps 36 (Gg2TZR_b5-8) and 37 (rmID4txSpsg) confirmed PUBLISHED. Ep 38 (The Mural) animated and scheduled for 10:00 (post uuid 3492859930457489519); not yet confirmed as published at the time of writing. It is the 16th post of December (see the monthly-limit note above): if the 20-post cap applies, 4 remain (Eps 39-42, the end of Arc A). Next run: check it, then make Ep 39 (Into the Bag).
 
 2026-12-14 afternoon run: Ep 38 confirmed PUBLISHED (9tZQ_SX2u5g). Ep 39 (Into the Bag) animated and scheduled for 17:00 (post uuid -9148070598681605418); not yet confirmed as published at the time of writing. It is the 17th post of December (see the monthly-limit note above): if the 20-post cap applies, 3 remain (Eps 40-42, the end of Arc A). Next run: check it, then make Ep 40 (The Rescue Plan).
+
+2026-12-15 morning run: Ep 39 confirmed PUBLISHED (anzyn249bKY). Ep 40 (The Rescue Plan) animated and scheduled for 10:00 (post uuid 1991071997812360659); not yet confirmed as published at the time of writing. It is the 18th post of December (see the monthly-limit note above): if the 20-post cap applies, 2 remain (Eps 41-42, the end of Arc A). Next run: check it, then make Ep 41 (The Kitchen Floor).
