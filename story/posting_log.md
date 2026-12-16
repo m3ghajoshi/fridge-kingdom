@@ -63,6 +63,7 @@
 | 39 | 2026-12-14 | 17:00 | Mon | |
 | 40 | 2026-12-15 | 10:00 | Tue | |
 | 41 | 2026-12-15 | 17:00 | Tue | |
+| 42 | 2026-12-16 | 10:00 | Wed | |
 
 2026-11-13 afternoon run: skipped. Eps 21–24 all hit Metricool "You have reached your Metricool account limit"; Eps 23 and 24 are still unpublished, so Ep 25 was not made or scheduled (it would fail too and air out of story order). Resume once the limit is fixed and Eps 23–24 are live.
 
@@ -192,3 +193,5 @@
 2026-12-15 morning run: Ep 39 confirmed PUBLISHED (anzyn249bKY). Ep 40 (The Rescue Plan) animated and scheduled for 10:00 (post uuid 1991071997812360659); not yet confirmed as published at the time of writing. It is the 18th post of December (see the monthly-limit note above): if the 20-post cap applies, 2 remain (Eps 41-42, the end of Arc A). Next run: check it, then make Ep 41 (The Kitchen Floor).
 
 2026-12-15 afternoon run: Ep 40 confirmed PUBLISHED (kGzPRQNooG8). Ep 41 (The Kitchen Floor) animated and scheduled for 17:00 (post uuid 7205802777486707812); not yet confirmed as published at the time of writing. It is the 19th post of December (see the monthly-limit note above): if the 20-post cap applies, 1 remains (Ep 42, the end of Arc A). Next run: check it, then make Ep 42 (The Bin).
+
+2026-12-16 morning run: Ep 41 confirmed PUBLISHED (XcRfDALHtFI). Ep 42 (The Bin, the last episode of Arc A) animated and scheduled for 10:00 (post uuid -2495592992404714317); Metricool accepted it and copied the media. It is the 20th post of December (see the monthly-limit note above): if the 20-post Free-plan cap applies, Ep 43 (Wilt's Secret, the start of Arc B) will fail until 01-01, so the next run should check Ep 42's status before making Ep 43.
