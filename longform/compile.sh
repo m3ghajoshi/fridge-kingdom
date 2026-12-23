@@ -96,7 +96,7 @@ done
 
 # --- outro ---
 NEXT_WEEK=$(( (LAST - 7) / 14 + 2 ))
-card build/lf/outro.mp4 5 end "New episodes every day" "Subscribe so you don't miss Week ${NEXT_WEEK}"
+card build/lf/outro.mp4 5 end "New episodes Mon, Wed and Fri" "Subscribe so you don't miss what happens next"
 add_seg build/lf/outro.mp4 "To be continued..."
 
 : > build/lf/list.txt

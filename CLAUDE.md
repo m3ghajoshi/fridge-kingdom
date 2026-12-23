@@ -1,6 +1,10 @@
 # Fridge Kingdom: Daily Episode Runbook
 
-This repo runs a wordless animated series posted to YouTube Shorts **twice a day**. Two scheduled runs fire each day (a morning run and an afternoon run). Each run makes and posts exactly ONE new episode for its slot. Follow these steps in order.
+This repo runs a wordless animated series posted to YouTube Shorts **Monday, Wednesday and Friday** at 17:00 Pacific, plus one long-form film **twice a month**. Each episode run makes and posts exactly ONE new episode. Follow these steps in order.
+
+## Monthly cap (check first, every posting run)
+
+Metricool's free plan publishes at most 20 posts per calendar month, counted once per network. Before making anything, count this month's published and scheduled posts in Metricool. If there are already 19 or more, make nothing, add a "held" line to `story/posting_log.md` and tell Megha. The schedule above uses at most 16.
 
 The owner (Megha) has given standing approval to post finished episodes publicly without asking first.
 
@@ -49,10 +53,10 @@ which ffmpeg   # must exist
 
 Brand id `7813281`, timezone `America/Los_Angeles`. Use `createScheduledPost`:
 
-- Date: this run's slot, from `story/posting_log.md` → "Current slots" (the morning run takes the morning slot, the afternoon run the afternoon slot). If the slot time has already passed today, schedule 10 minutes from now.
-- `providers`: `[{"network": "youtube"}]`. If the brand also has Instagram or TikTok connected (check `getBrandSettings`), add them with `instagramData: {"type": "REEL"}` and `tiktokData: {}`.
+- Date: today at the Short slot (17:00) from `story/posting_log.md` → "Current slots". If the slot time has already passed today, schedule 10 minutes from now.
+- `providers`: `[{"network": "youtube"}]`. YouTube only, even if Instagram or TikTok get connected: each extra network counts as another post against the cap.
 - `youtubeData`: `{"title": "<title following the playbook's title rule> | Fridge Kingdom Ep. N", "type": "short", "privacy": "public", "category": "FILM_ANIMATION", "madeForKids": false, "isAiGeneratedContent": false, "tags": ["Fridge Kingdom", "animation", "cartoon", "funny animation", "wordless cartoon"]}`
-- `text`: the episode caption from the week file, one line about the episode, "A wordless cartoon from Fridge Kingdom. New episode every day.", a question for comments, then `#FridgeKingdom #animation #cartoon #shorts`.
+- `text`: the episode caption from the week file, one line about the episode, "A wordless cartoon from Fridge Kingdom. New episodes Monday, Wednesday and Friday.", a question for comments, then `#FridgeKingdom #animation #cartoon #shorts`.
 - `draft: false`, `autoPublish: true`.
 
 The response's `media` URL should switch to `static.metricool.com`. That means Metricool copied the file.
@@ -67,7 +71,7 @@ The response's `media` URL should switch to `static.metricool.com`. That means M
 
 ## Writing a new week
 
-At two posts a day, a week is **14 episodes**. When no week in the bible's Weeks table covers episode N:
+A "week" in these files is a story batch of **14 episodes** (about a month of posting). When no week in the bible's Weeks table covers episode N:
 
 1. Re-read the whole bible, especially Open threads and the last cliffhanger.
 2. Write `story/weekK.md` (K = next week number): a 14-episode storyline that continues directly from the last cliffhanger, in the same format as `story/week1.md` (a one-line summary and a timed-beat table per episode, the Duck's location, new assets, and a captions table). It can be one long arc or two linked 7-episode arcs.
@@ -77,14 +81,9 @@ At two posts a day, a week is **14 episodes**. When no week in the bible's Weeks
 6. Do the weekly posting-time review (below).
 7. Include a short summary of the new week, the new characters, and any slot changes in the note to Megha.
 
-## Posting-time experiments
+## Posting time
 
-Megha wants the two daily slots tuned for views, at your discretion. During the new-week step only (not every run):
-
-1. Pull per-episode YouTube views from Metricool analytics (`getAnalyticsAvailableMetrics` for youtube, then `getAnalyticsDataByMetrics`) and record them in `story/posting_log.md`.
-2. Check `getBestTimeToPostByNetwork` for youtube.
-3. Keep one slot as the control (start: 17:00) and move the other slot to test a new time (start: 10:00). Change at most one slot per week, keep times between 07:00 and 21:00 Pacific, and write the reasoning in the log's "Experiments" section.
-4. Episodes are only a few days old when compared, so look for clear differences across several episodes, not single-video noise.
+One Short slot, 17:00 Pacific. During the new-batch step only, review YouTube views and `getBestTimeToPostByNetwork`, and change the slot only on a clear difference. Log the reasoning in `story/posting_log.md`.
 
 ## Nightly analytics run
 
@@ -100,9 +99,9 @@ A separate scheduled run does this every evening. It does not make or post episo
 5. Commit and push (`git pull --rebase` first, since the episode runs also push).
 6. Send Megha a short note: total views and subscribers, the best episode so far and why it might have worked, the experiment's status, and any rule changes. If there's no data yet, say so in one line.
 
-## Weekly long-form film
+## Long-form film (twice a month)
 
-Once a week, after the last episode of a week's storyline has been animated (episodes are renamed "Scheduled" in the bible), compile that week into one landscape 16:9 film for YouTube long-form. This is a separate task from the daily episode runs: it makes ONE film, posts nothing else, and never changes episode code.
+On the 15th and 28th, compile the oldest finished story arc that has no film yet (published episodes only; arcs in order: 1–7, 8–14, 15–21, 22–28, 29–35, 36–42, ...) into one landscape 16:9 film. If the arc isn't fully published, skip and say so. Check the monthly cap first. This run makes ONE film, posts nothing else, never changes episode code, and records the film in `story/posting_log.md`.
 
 1. Setup as in step 0, then render and compile in one command (episodes re-render from code into `build/`, about 1 minute each):
 

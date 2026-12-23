@@ -2,10 +2,10 @@
 
 ## Current slots (Pacific time)
 
-| Slot | Time | Role |
+| Slot | Time | Days |
 | --- | --- | --- |
-| Morning | 10:00 | Test slot (may move) |
-| Afternoon | 17:00 | Control slot |
+| Short | 17:00 | Mon, Wed, Fri |
+| Long-form film | 10:00 | 15th and 28th |
 
 ## Experiments
 

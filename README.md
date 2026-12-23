@@ -1,6 +1,6 @@
 # Fridge Kingdom
 
-A wordless animated series about a tiny kingdom inside a fridge. New episode daily on YouTube: [@fridgekingdomm](https://www.youtube.com/@fridgekingdomm).
+A wordless animated series about a tiny kingdom inside a fridge. New episodes Monday, Wednesday and Friday on YouTube: [@fridgekingdomm](https://www.youtube.com/@fridgekingdomm).
 
 - `story/bible.md`: cast, rules, episode log, open threads
 - `story/weekN.md`: each week's 7-episode script
