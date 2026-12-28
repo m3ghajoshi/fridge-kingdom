@@ -229,3 +229,5 @@
 2026-12-25 run (Fri): held. Metricool shows 20 posts in December (Eps 23–42), at or over the 19-post hold threshold, and no note of an upgrade from Megha. Ep 43 (Wilt's Secret) not made or scheduled. Next runs: resume with Ep 43 on 2027-01-01 (or sooner if Megha confirms an upgrade).
 
 2026-12-28 long-form film run: held. Metricool shows 20 posts in December (Eps 23–42, all PUBLISHED), over the 19-post hold threshold of the Free plan's 20-post monthly cap, so no film was made or scheduled. The oldest arc without a film is still Eps 1–7 (fully published). Next long-form run: 2027-01-15, starting with Eps 1–7 (and Megha's approval is still needed before the first film is scheduled).
+
+2026-12-28 run (Mon): held. Metricool shows 20 posts in December (Eps 23–42, all PUBLISHED), at or over the 19-post hold threshold, and no note of an upgrade from Megha. Ep 43 (Wilt's Secret) not made or scheduled. Next runs: resume with Ep 43 on 2027-01-01 (or sooner if Megha confirms an upgrade).
