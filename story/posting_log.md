@@ -64,6 +64,7 @@
 | 40 | 2026-12-15 | 10:00 | Tue | |
 | 41 | 2026-12-15 | 17:00 | Tue | |
 | 42 | 2026-12-16 | 10:00 | Wed | |
+| 43 | 2027-01-01 | 17:00 | Fri | |
 
 2026-11-13 afternoon run: skipped. Eps 21–24 all hit Metricool "You have reached your Metricool account limit"; Eps 23 and 24 are still unpublished, so Ep 25 was not made or scheduled (it would fail too and air out of story order). Resume once the limit is fixed and Eps 23–24 are live.
 
@@ -233,3 +234,5 @@
 2026-12-28 run (Mon): held. Metricool shows 20 posts in December (Eps 23–42, all PUBLISHED), at or over the 19-post hold threshold, and no note of an upgrade from Megha. Ep 43 (Wilt's Secret) not made or scheduled. Next runs: resume with Ep 43 on 2027-01-01 (or sooner if Megha confirms an upgrade).
 
 2026-12-30 run (Wed): held. Metricool shows 20 posts in December (Eps 23–42, all PUBLISHED), at or over the 19-post hold threshold, and no note of an upgrade from Megha. Ep 43 (Wilt's Secret) not made or scheduled. Next runs: resume with Ep 43 on 2027-01-01 (or sooner if Megha confirms an upgrade).
+
+2027-01-01 run (Fri): monthly cap reset; January had 0 posts before this run. Ep 43 (Wilt's Secret, variant A) animated and scheduled for 2027-01-01 17:00 Pacific (Fri), YouTube only, post uuid -8055643905385609719; the 1st post of January. Next run: Ep 44 (Trash Day) on Mon 2027-01-04.
