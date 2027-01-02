@@ -236,3 +236,5 @@
 2026-12-30 run (Wed): held. Metricool shows 20 posts in December (Eps 23–42, all PUBLISHED), at or over the 19-post hold threshold, and no note of an upgrade from Megha. Ep 43 (Wilt's Secret) not made or scheduled. Next runs: resume with Ep 43 on 2027-01-01 (or sooner if Megha confirms an upgrade).
 
 2027-01-01 run (Fri): monthly cap reset; January had 0 posts before this run. Ep 43 (Wilt's Secret, variant A) animated and scheduled for 2027-01-01 17:00 Pacific (Fri), YouTube only, post uuid -8055643905385609719; the 1st post of January. Next run: Ep 44 (Trash Day) on Mon 2027-01-04.
+
+2027-01-01 nightly analytics note: Ep 43's post (Metricool id 498436319) shows ERROR on YouTube: "Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day'" (a YouTube API daily upload limit, not the monthly cap). Ep 43 is NOT on YouTube yet, though the bible row says Scheduled. Before posting Ep 44, check whether Megha retried Ep 43; if it is still not published, tell her, so the episodes don't go out of order.
